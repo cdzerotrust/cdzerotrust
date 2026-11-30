@@ -51,6 +51,14 @@ My focus is translating cybersecurity principles into practical, measurable secu
 ![Incident Management](https://img.shields.io/badge/Incident-Management-6A1B9A?style=for-the-badge)
 ![Debian Linux](https://img.shields.io/badge/Debian-Linux-A81D33?style=for-the-badge)
 ![Technical Investigations](https://img.shields.io/badge/Technical-Investigations-0078D4?style=for-the-badge)
+![Vulnerability Management](https://img.shields.io/badge/Vulnerability_Management-B71C1C?style=for-the-badge)
+![Greenbone](https://img.shields.io/badge/Greenbone-OpenVAS-43A047?style=for-the-badge)
+![Linux Hardening](https://img.shields.io/badge/Linux_Hardening-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Firewall Engineering](https://img.shields.io/badge/Firewall_Engineering-E65100?style=for-the-badge)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
+![Risk Management](https://img.shields.io/badge/Risk_Management-1565C0?style=for-the-badge)
+![Risk Acceptance](https://img.shields.io/badge/Risk_Acceptance-6A1B9A?style=for-the-badge)
+![IGA](https://img.shields.io/badge/Identity_Governance-IGA-00897B?style=for-the-badge)
 
 ---
 
