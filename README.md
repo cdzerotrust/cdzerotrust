@@ -79,34 +79,11 @@ My focus is translating cybersecurity principles into practical, measurable secu
 
 ## 🏔️ Sentinel Ridge Lab Architecture
 
-```text
-                   SENTINEL RIDGE
-                 CYBERSECURITY LABS
-                          |
-                   OPNsense Firewall
-                          |
-                     Proxmox
-                          |
-           +--------------+--------------+
-           |              |              |
-        AD DS         Windows 11       Linux
-       Server         Endpoint        Systems
-           |              |
-           +------+-------+
-                  |
-          Microsoft Entra ID P2
-                  |
-       +----------+----------+
-       |          |          |
-      PIM    Conditional    MFA
-               Access
-                  |
-            Microsoft Intune
-                  |
-          Zero Trust Identity
-```
+![Sentinel Ridge Cybersecurity Lab Architecture](sentinel-ridge-architecture.png)
 
-*Simplified conceptual architecture of my cybersecurity lab environment.*
+*Conceptual architecture of my independent cybersecurity lab,
+integrating enterprise identity, endpoint security, Zero Trust,
+and risk governance.*
 
 ---
 
