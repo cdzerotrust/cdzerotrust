@@ -24,14 +24,62 @@ My focus is translating cybersecurity principles into practical, measurable secu
 
 ## 🎓 Certifications & Education
 
-| Certification | Status |
-|---|---|
-| CISA – Certified Information Systems Auditor | ✅ Certified |
-| Microsoft SC-300 – Identity and Access Administrator | ✅ Certified |
-| CompTIA Security+ | ✅ Certified |
-| ITIL 4 Foundation | ✅ Certified |
-| B.S. Cybersecurity & Information Assurance – WGU | 🎓 Completed |
-| Microsoft MD-102 – Endpoint Administrator | 📚 In Progress |
+<table>
+<tr>
+<td valign="middle">
+
+<table>
+<tr>
+<th>Certification</th>
+<th>Status</th>
+</tr>
+<tr>
+<td>CISA – Certified Information Systems Auditor</td>
+<td>✅ Certified</td>
+</tr>
+<tr>
+<td>Microsoft SC-300 – Identity and Access Administrator</td>
+<td>✅ Certified</td>
+</tr>
+<tr>
+<td>CompTIA Security+</td>
+<td>✅ Certified</td>
+</tr>
+<tr>
+<td>ITIL 4 Foundation</td>
+<td>✅ Certified</td>
+</tr>
+<tr>
+<td>B.S. Cybersecurity & Information Assurance – WGU</td>
+<td>🎓 Completed</td>
+</tr>
+<tr>
+<td>Microsoft MD-102 – Endpoint Administrator</td>
+<td>📚 In Progress</td>
+</tr>
+</table>
+
+</td>
+<td width="440" align="center" valign="middle">
+
+<p align="center">
+<strong>Verified Credentials</strong>
+<br><br>
+
+<a href="https://www.credly.com/users/christopher-davis.42917286">
+<img width="280" src="https://img.shields.io/badge/Credly-Verified_Credentials-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly">
+</a>
+
+<br><br>
+
+<a href="https://learn.microsoft.com/en-us/users/christopherdavis-2988/">
+<img width="280" src="https://img.shields.io/badge/Microsoft_Learn-Certifications-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Learn">
+</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
