@@ -72,7 +72,7 @@ My focus is translating cybersecurity principles into practical, measurable secu
 
 <br><br>
 
-<a href="https://learn.microsoft.com/en-us/users/christopherdavis-2988/">
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/ChristopherDavis-2988/BDFC362EC8D8328?sharingId=223339963606165B">
 <img width="280" src="https://img.shields.io/badge/Microsoft_Learn-Certifications-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Learn">
 </a>
 </p>
