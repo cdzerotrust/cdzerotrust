@@ -107,6 +107,11 @@ My focus is translating cybersecurity principles into practical, measurable secu
 ![Risk Management](https://img.shields.io/badge/Risk_Management-1565C0?style=for-the-badge)
 ![Risk Acceptance](https://img.shields.io/badge/Risk_Acceptance-6A1B9A?style=for-the-badge)
 ![IGA](https://img.shields.io/badge/Identity_Governance-IGA-00897B?style=for-the-badge)
+![midPoint](https://img.shields.io/badge/midPoint-IGA-009688?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-Reverse_Proxy-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![PKI](https://img.shields.io/badge/PKI-TLS_Certificates-6A1B9A?style=for-the-badge)
+
 
 ---
 
@@ -122,6 +127,7 @@ My focus is translating cybersecurity principles into practical, measurable secu
 | 💻 [Windows 11 Autopilot & Intune Deployment](https://github.com/cdzerotrust/Windows-Autopilot-Intune-Deployment) | Windows Autopilot, Microsoft Entra Join, Intune MDM, Device Compliance, CHG0001002 |
 | 🛠️ [Sentinel Ridge Incident Management](https://github.com/cdzerotrust/Sentinel-Ridge-Incident-Management) | Incident Management, IAM Troubleshooting, Root Cause Analysis, Linux Recovery, NIST 800-53 |
 | 🛡️ [Vulnerability Management & Risk Governance](https://github.com/cdzerotrust/Vulnerability-Management-Risk-Governance) | Vulnerability Management, Linux Hardening, Secure Remote Access, GRC, Risk Acceptance, IAM Governance, Separation of Duties |
+| 🪪 [Identity Governance & Administration (IGA)](https://github.com/cdzerotrust/Identity-Governance-Administration) | midPoint IGA, Docker, PostgreSQL, NGINX, PKI/TLS, Security Hardening, Backup Integrity, Operational Resilience |
 
 ---
 
