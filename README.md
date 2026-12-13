@@ -54,7 +54,7 @@ My focus is translating cybersecurity principles into practical, measurable secu
 <td>🎓 Completed</td>
 </tr>
 <tr>
-<td>Microsoft 365 Certified: Endpoint Administrator Associater</td>
+<td>Microsoft 365 Certified: Endpoint Administrator Associate</td>
 <td>📚 In Progress</td>
 </tr>
 </table>
